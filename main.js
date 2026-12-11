@@ -1,6 +1,6 @@
 /* 형사 종합 홈페이지 (시안) */
 var CONFIG = {
-  GA_ID: '',                       // GA4 측정 ID를 받으면 넣기 (예: 'G-XXXXXXX')
+  GA_ID: 'G-58ER2DT5TV',                       // GA4 측정 ID를 받으면 넣기 (예: 'G-XXXXXXX')
   KAKAO_URL: 'https://pf.kakao.com/_vYxceX/chat',
   TEL: 'tel:01035834544'
 };
