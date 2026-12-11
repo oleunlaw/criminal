@@ -249,3 +249,61 @@ body.sub{padding-bottom:0}
 .paper img{width:135%;max-width:none;margin-left:-17.5%}
 .paper.two img{width:67%;margin-left:0}
 .flow{background:var(--warm)}
+
+/* 설명 영상 레일 v2: 쇼츠·롱폼 섞어서, 그 자리 재생, PC는 끌어서 넘김 */
+.rail-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.rail-nav{display:none;gap:8px}
+.rail-nav button{width:46px;height:46px;border-radius:50%;background:#fff;color:var(--ink);font-size:26px;line-height:1;box-shadow:0 2px 10px rgba(0,0,0,.08);transition:background .15s}
+.rail-nav button:hover{background:var(--mint)}
+.rail{align-items:flex-start;scroll-snap-type:x proximity}
+.vid{width:84vw;max-width:none}
+.vid .thumb{aspect-ratio:16/9;cursor:pointer}
+.vid.short{width:46vw}
+.vid.short .thumb{aspect-ratio:9/16}
+.vid .cat{background:var(--mint);color:var(--teal)}
+.vid b{font-size:15.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.vid.short .body{padding:12px 12px 16px}
+.vid.short b{font-size:14.5px}
+.more-ch{display:grid;place-items:center;align-self:stretch;width:40vw;min-height:120px;background:var(--teal);color:#fff;font-weight:800;font-size:16px;text-align:center;line-height:1.5}
+.rail.drag{cursor:grabbing;scroll-snap-type:none;user-select:none}
+.rail.drag .thumb{pointer-events:none}
+
+/* 파트너 변호사: 사진 위에 이름, 올리면 약력 */
+.partner-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:34px}
+.partner-head b{font-size:19px;letter-spacing:-.03em}
+.partner-head span{font-size:13.5px;color:var(--faint)}
+.hint-pc{display:none}
+.partners{grid-template-columns:1fr;gap:12px;margin-top:14px}
+.pt{position:relative;display:block;width:100%;padding:0;border-radius:20px;overflow:hidden;background:#C9C3B8;text-align:left;cursor:pointer}
+.pt img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 12%;transition:transform .4s}
+.pt .ov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;color:#fff;background:linear-gradient(180deg,rgba(22,63,63,0) 45%,rgba(16,40,40,.92) 100%);transition:background .3s}
+.pt .ov b{font-size:21px;font-weight:800;letter-spacing:-.03em}
+.pt .ov .rl{margin-top:2px;font-size:13.5px;color:var(--mint-t)}
+.pt ul{max-height:0;opacity:0;overflow:hidden;transform:translateY(8px);transition:max-height .35s,opacity .25s,transform .35s}
+.pt li{position:relative;padding:3px 0 3px 12px;font-size:13.5px;line-height:1.45;color:rgba(255,255,255,.85)}
+.pt li::before{content:"";position:absolute;left:0;top:11px;width:4px;height:4px;border-radius:50%;background:var(--accent)}
+.pt.on .ov{background:linear-gradient(180deg,rgba(22,63,63,.1) 10%,rgba(16,40,40,.95) 62%)}
+.pt.on ul{max-height:200px;opacity:1;transform:none;margin-top:12px}
+
+@media (hover:hover) and (pointer:fine){
+  .hint-pc{display:inline}.hint-m{display:none}
+  .pt:hover img{transform:scale(1.05)}
+  .pt:hover .ov{background:linear-gradient(180deg,rgba(22,63,63,.1) 10%,rgba(16,40,40,.95) 62%)}
+  .pt:hover ul{max-height:200px;opacity:1;transform:none;margin-top:12px}
+  .rail{cursor:grab}
+}
+@media (min-width:900px){
+  .rail-nav{display:flex}
+  .rail{margin:28px 0 0;padding:0 0 6px}
+  .vid,.vid.short{width:auto}
+  .vid .thumb{height:340px;width:604px;aspect-ratio:auto}
+  .vid.short .thumb{width:191px}
+  .vid .body{width:604px}
+  .vid.short .body{width:191px}
+  .more-ch{width:191px;height:340px;min-height:0;align-self:flex-start}
+  .partners{grid-template-columns:repeat(3,1fr);gap:16px}
+  .pt img{aspect-ratio:3/4}
+}
+.rail{scroll-padding:0 20px}@media (min-width:900px){.rail{scroll-padding:0}}
+.soft .area{background:#fff}#results .doc{background:var(--warm)}#results .paper{background:#E6E3DB}#results .paper::after{background:linear-gradient(180deg,rgba(230,227,219,0),#E6E3DB)}
+.vid .body b:first-child{margin-top:0}

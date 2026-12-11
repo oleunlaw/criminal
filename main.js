@@ -91,17 +91,71 @@ stageBox.addEventListener('click', function (e) {
   if (innerWidth < 900) result.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 });
 
-/* 영상: 누르면 그 자리에서 재생 */
-document.querySelectorAll('.thumb[data-yt]').forEach(function (t) {
-  t.addEventListener('click', function () {
-    if (t.querySelector('iframe')) return;
-    var id = t.getAttribute('data-yt');
-    if (t.getAttribute('data-short')) { window.open('https://www.youtube.com/shorts/' + id, '_blank', 'noopener'); track('video', id); return; }
-    t.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1" title="사례 영상" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
-    track('video', id);
+/* 영상: 유튜브 채널 최신 목록(videos.json, 하루 한 번 자동 갱신)으로 줄을 다시 그림.
+   읽지 못하면 HTML에 적어 둔 영상을 그대로 보여 줌 */
+function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function vidCard(v) {
+  var img = v.short
+    ? '<img src="https://i.ytimg.com/vi/' + v.id + '/oardefault.jpg" onerror="this.onerror=null;this.src=\'https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg\'" alt="" loading="lazy" draggable="false">'
+    : '<img src="https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg" alt="" loading="lazy" draggable="false">';
+  return '<div class="vid' + (v.short ? ' short' : '') + '"><div class="thumb" data-yt="' + esc(v.id) + '">' + img +
+    '<button class="play" type="button" aria-label="영상 재생"></button></div><div class="body">' +
+    (v.cat ? '<span class="cat">' + esc(v.cat) + '</span>' : '') + '<b>' + esc(v.title) + '</b></div></div>';
+}
+var vrail = document.getElementById('vrail');
+if (vrail && window.fetch) {
+  fetch('videos.json?d=' + new Date().toISOString().slice(0, 10)).then(function (r) { return r.json(); }).then(function (d) {
+    if (!d.videos || !d.videos.length) return;
+    var more = vrail.querySelector('.more-ch');
+    vrail.innerHTML = d.videos.slice(0, 15).map(vidCard).join('') + (more ? more.outerHTML : '');
+    vrail.scrollLeft = 0;
+  }).catch(function () {});
+}
+
+/* 누르면 그 자리에서 재생 (쇼츠·롱폼 모두), 다른 영상은 멈춤 */
+if (vrail) vrail.addEventListener('click', function (e) {
+  var t = e.target.closest('.thumb[data-yt]');
+  if (!t || t.querySelector('iframe')) return;
+  vrail.querySelectorAll('.thumb[data-yt]').forEach(function (o) { if (o !== t && o._html) { o.innerHTML = o._html; } });
+  t._html = t.innerHTML;
+  var id = t.getAttribute('data-yt');
+  t.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1" title="설명 영상" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+  track('video', id);
+});
+/* 영상 줄: PC는 마우스로 끌어서 넘기기 + 화살표 */
+var rail = document.getElementById('vrail');
+if (rail) {
+  var down = false, sx = 0, sl = 0, moved = 0;
+  rail.addEventListener('pointerdown', function (e) {
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    down = true; moved = 0; sx = e.clientX; sl = rail.scrollLeft;
+  });
+  addEventListener('pointermove', function (e) {
+    if (!down) return;
+    var dx = e.clientX - sx;
+    if (Math.abs(dx) > 5 && !rail.classList.contains('drag')) rail.classList.add('drag');
+    moved = Math.max(moved, Math.abs(dx));
+    if (rail.classList.contains('drag')) { rail.scrollLeft = sl - dx; e.preventDefault(); }
+  });
+  addEventListener('pointerup', function () {
+    if (!down) return; down = false;
+    setTimeout(function () { rail.classList.remove('drag'); }, 0);
+  });
+  rail.addEventListener('click', function (e) { if (moved > 5) { e.preventDefault(); e.stopPropagation(); moved = 0; } }, true);
+  rail.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  function step(dir) { rail.scrollBy({ left: dir * rail.clientWidth * 0.8, behavior: 'smooth' }); }
+  var rp = document.querySelector('.rail-nav .rp'), rn = document.querySelector('.rail-nav .rn');
+  if (rp) rp.addEventListener('click', function () { step(-1); });
+  if (rn) rn.addEventListener('click', function () { step(1); });
+}
+
+/* 파트너 변호사: 휴대폰은 눌러서 약력 열기 */
+document.querySelectorAll('.pt').forEach(function (c) {
+  c.addEventListener('click', function () {
+    document.querySelectorAll('.pt').forEach(function (o) { if (o !== c) o.classList.remove('on'); });
+    c.classList.toggle('on');
   });
 });
-
 /* 결정문 크게 보기 */
 var lb = document.createElement('div'); lb.className = 'lb'; lb.setAttribute('role', 'dialog'); lb.setAttribute('aria-modal', 'true');
 lb.innerHTML = '<button class="x" type="button" aria-label="닫기">×</button><div class="in"></div>';
