@@ -2,6 +2,13 @@
  "channel": "@lawoleun",
  "videos": [
   {
+   "id": "MQReyTzgkOk",
+   "title": "\"취하 안 하면 회사에 알린다\" 이 말이 보복범죄가 됩니다",
+   "cat": "",
+   "short": true,
+   "published": "2026-12-14"
+  },
+  {
    "id": "HQCCl4bfBgA",
    "title": "공중협박죄, 장난으로 폭파 협박 글 올리면? 징역형에 손해배상까지",
    "cat": "",
@@ -98,13 +105,6 @@
    "cat": "강제추행",
    "short": true,
    "published": "2026-11-30"
-  },
-  {
-   "id": "gGGqyNn_xQQ",
-   "title": "준강간 조사에서 이 말 하면 불리해집니다",
-   "cat": "준강간",
-   "short": true,
-   "published": "2026-11-29"
   }
  ]
 }
