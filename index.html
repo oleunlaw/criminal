@@ -12,7 +12,7 @@
 <meta property="og:description" content="첫 진술 전에, 변호사부터. 지금 해야 할 일부터 알려 드려요.">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-<link rel="stylesheet" href="style.css?v=20261211e">
+<link rel="stylesheet" href="style.css?v=20261214q">
 </head>
 <body>
 
@@ -21,6 +21,7 @@
   <nav>
     <a href="#finder">내 상황 찾기</a>
     <a href="#areas">사건 분야</a>
+    <a href="#qna">단계별 질문</a>
     <a href="#cases">설명 영상</a>
     <a href="#lawyer">변호사</a>
     <a href="#faq">자주 묻는 질문</a>
@@ -102,30 +103,155 @@
     <button class="doc" type="button" data-full="img/docs/r9.jpg" data-full2="img/docs/r8.jpg"><span class="paper two"><img src="img/docs/r9.jpg" alt="구속적부심 결정" loading="lazy"><img src="img/docs/r8.jpg" alt="판결문" loading="lazy"></span><span class="dt"><em class="badge">석방 뒤 집행유예</em><b>현행범 체포 뒤 구속까지 된 경찰관 폭행·업무방해 사건</b><small>구속적부심으로 석방된 뒤 집행유예로 끝났어요.</small></span></button>
   </div>
   <p class="note">사건마다 사실관계와 결과는 다를 수 있어요.</p>
-</div></section>
 
-<section class="soft" id="proof"><div class="wrap">
-  <div class="kick">직접 확인해 보세요</div>
-  <h2>말보다<br>확인할 수 있는 것</h2>
-  <div class="proof">
-    <div class="tile wide">
-      <small>대한변호사협회 등록 전문분야</small>
-      <strong>형사법</strong>
-      <span>2019년 12월 등록. 대한변협 변호사 검색에서 누구나 확인할 수 있어요.</span>
-      <a class="chk" href="https://www.koreanbar.or.kr/pages/search/search1.asp?parts=&amp;searchtype=mname&amp;searchstr=%EB%B0%95%EC%84%9D%EC%A3%BC&amp;special1=&amp;special1_1=&amp;sido1=&amp;gun1=" target="_blank" rel="noopener" data-act="verify" data-loc="proof">대한변협에서 등록 확인하기 <span aria-hidden="true">↗</span></a>
+  <div class="qna" id="qna">
+    <div class="kick">단계별 질문</div>
+    <h2>지금 어느 단계에<br>있으십니까?</h2>
+    <p class="lead">지금 상황에 맞는 질문을 바로 보여 드립니다.</p>
+    <div class="steps"><button type="button" class="st on" data-st="start" data-act="qa_stage" data-loc="start"><b>연락 받음</b><span>출석요구 문자·전화</span></button><button type="button" class="st" data-st="invest" data-act="qa_stage" data-loc="invest"><b>조사</b><span>경찰 조사·압수수색</span></button><button type="button" class="st" data-st="respond" data-act="qa_stage" data-loc="respond"><b>합의·대응</b><span>합의, 반성문, 맞고소</span></button><button type="button" class="st" data-st="decide" data-act="qa_stage" data-loc="decide"><b>처분</b><span>불송치, 회사</span></button><button type="button" class="st" data-st="after" data-act="qa_stage" data-loc="after"><b>그 뒤</b><span>벌금, 무고죄</span></button><button type="button" class="st" data-st="victim" data-act="qa_stage" data-loc="victim"><b>피해자예요</b><span>고소하려는 분</span></button></div>
+    <div class="qa-list">
+    <details class="qa" id="q1" data-st="start">
+      <summary><span class="qn">Q</span><span class="qt">경찰서에서 출석요구 문자가 왔는데, 무슨 일인지는 안 알려줘요. 어떻게 해야 하나요?</span></summary>
+      <div class="qa-body">
+        <p class="qa-short">실제 경찰서에서 보낸 문자인지부터 확인하세요. 문자 속 번호나 링크 말고 경찰서 대표번호로 전화해 담당 수사관이 맞는지 확인하는 게 안전해요.</p>
+        <details class="qa-more"><summary>자세히 보기</summary><p>담당 수사관에게는 내가 피의자인지 참고인인지, 어떤 혐의인지, 고소로 시작된 사건인지 물어볼 수 있어요. 출석 날짜는 수사관과 협의해 조정할 수 있고, 고소 사건이라면 정보공개청구로 고소장 중 공개 가능한 부분을 미리 확인하는 방법도 있어요. 무엇보다 준비 없이 가서 기억나지 않는 일을 추측으로 말하거나 길게 설명하지 않는 게 중요해요.</p></details>
+        <p class="qa-check">이 부분은 사건마다 다르니 확인이 필요해요.</p>
+        <div class="qa-cta"><a class="mini-call" href="tel:01035834544" data-act="call" data-loc="qa_q1">내 사건 확인하기</a><a class="mini-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="qa_q1">카톡으로 남기기</a></div>
+        <div class="qa-rel"><b>이어서 많이 묻는 질문</b><a href="#q2" data-act="qa_related" data-loc="q1_to_q2">출석요구에 안 가면</a><a href="#q3" data-act="qa_related" data-loc="q1_to_q3">진술 거부하면 불리할까</a></div>
+      </div>
+    </details>
+    <details class="qa" id="q2" data-st="start">
+      <summary><span class="qn">Q</span><span class="qt">경찰 출석요구에 안 가면 어떻게 되나요?</span></summary>
+      <div class="qa-body">
+        <p class="qa-short">참고인이라면 출석할 법적 의무가 없어요. 피의자가 정당한 이유 없이 출석요구에 응하지 않으면 체포영장이 청구될 수 있어요(형사소송법 제200조의2).</p>
+        <details class="qa-more"><summary>자세히 보기</summary><p>흔히 세 번까지는 괜찮다고 하지만 그런 규정은 없고, 사건에 따라 더 일찍 영장이 청구될 수도 있어요. 날짜를 미루는 것과 연락을 끊고 안 가는 건 달라요. 사정이 있으면 이유를 설명하고 새 날짜를 협의하세요. 참고인으로 불렸더라도 수사 중에 피의자로 바뀔 수 있다는 점도 알아 두세요.</p></details>
+        <p class="qa-check">이 부분은 사건마다 다르니 확인이 필요해요.</p>
+        <div class="qa-cta"><a class="mini-call" href="tel:01035834544" data-act="call" data-loc="qa_q2">내 사건 확인하기</a><a class="mini-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="qa_q2">카톡으로 남기기</a></div>
+        <div class="qa-rel"><b>이어서 많이 묻는 질문</b><a href="#q1" data-act="qa_related" data-loc="q2_to_q1">출석요구 문자, 무슨 일인지 모를 때</a><a href="#q12" data-act="qa_related" data-loc="q2_to_q12">국선변호인, 아무나 될까</a></div>
+      </div>
+    </details>
+    <details class="qa" id="q3" data-st="invest">
+      <summary><span class="qn">Q</span><span class="qt">경찰 조사에서 진술을 거부하면, 오히려 불리해지나요?</span></summary>
+      <div class="qa-body">
+        <p class="qa-short">진술거부권은 헌법과 형사소송법(제244조의3)이 보장하는 권리이고, 진술을 거부했다는 이유만으로 불이익을 줄 수는 없어요.</p>
+        <details class="qa-more"><summary>자세히 보기</summary><p>다만 아무 설명도 하지 않으면 수사기관은 상대방 진술과 이미 확보한 증거로만 판단하게 되어, 내게 유리한 사정이 전달되지 않을 수 있어요. 그래서 모든 질문에 침묵하기보다 사실관계가 불분명하거나 준비되지 않은 부분만 답을 미루는 경우가 많아요. 첫 조사에서 답을 미뤘더라도 나중에 추가 조사나 의견서로 입장을 밝힐 수 있어요.</p></details>
+        <p class="qa-check">이 부분은 사건마다 다르니 확인이 필요해요.</p>
+        <div class="qa-cta"><a class="mini-call" href="tel:01035834544" data-act="call" data-loc="qa_q3">내 사건 확인하기</a><a class="mini-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="qa_q3">카톡으로 남기기</a></div>
+        <div class="qa-rel"><b>이어서 많이 묻는 질문</b><a href="#q1" data-act="qa_related" data-loc="q3_to_q1">출석요구 문자, 무슨 일인지 모를 때</a><a href="#q8" data-act="qa_related" data-loc="q3_to_q8">반성문, 정말 도움 될까</a></div>
+      </div>
+    </details>
+    <details class="qa" id="q4" data-st="invest">
+      <summary><span class="qn">Q</span><span class="qt">압수수색으로 휴대폰을 가져갔는데, 언제 돌려받을 수 있나요?</span></summary>
+      <div class="qa-body">
+        <p class="qa-short">압수된 휴대폰을 언제까지 돌려줘야 한다는 법정 기한은 없어요. 보통 포렌식으로 필요한 정보를 확보하면 휴대폰을 계속 보관할 필요가 줄어 수사 중에도 돌려받을 수 있고, 포렌식이 밀리면 몇 주에서 몇 달이 걸리기도 해요.</p>
+        <details class="qa-more"><summary>자세히 보기</summary><p>휴대폰 자체가 증거이거나 몰수 대상이면 더 오래 걸리거나 돌려받지 못할 수 있어요. 생활이나 일에 꼭 필요하다면 환부나 가환부를 신청할 수 있고(형사소송법 제218조의2), 거부되면 법원에 준항고로 다툴 수 있어요. 휴대폰을 돌려받았다고 수사가 끝난 건 아니니, 어떤 범위의 정보가 압수됐는지도 함께 확인하세요.</p></details>
+        <p class="qa-check">이 부분은 사건마다 다르니 확인이 필요해요.</p>
+        <div class="qa-cta"><a class="mini-call" href="tel:01035834544" data-act="call" data-loc="qa_q4">내 사건 확인하기</a><a class="mini-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="qa_q4">카톡으로 남기기</a></div>
+        <div class="qa-rel"><b>이어서 많이 묻는 질문</b><a href="#q3" data-act="qa_related" data-loc="q4_to_q3">진술 거부하면 불리할까</a><a href="#q10" data-act="qa_related" data-loc="q4_to_q10">수사받으면 회사에 알려질까</a></div>
+      </div>
+    </details>
+    <details class="qa" id="q12" data-st="invest">
+      <summary><span class="qn">Q</span><span class="qt">국선변호인은 아무나 신청할 수 있나요?</span></summary>
+      <div class="qa-body">
+        <p class="qa-short">신청은 누구나 할 수 있지만, 요건이 맞아야 선정돼요. 피고인이 구속됐거나, 미성년자, 70세 이상, 듣거나 말하는 데 장애가 있는 사람, 심신장애가 의심되는 사람이거나 무거운 죄로 기소된 경우에는 법원이 직접 국선변호인을 선정해요(형사소송법 제33조).</p>
+        <details class="qa-more"><summary>자세히 보기</summary><p>그 밖에는 형편이 어려운 사정을 서류로 보여 주고 청구해야 해요. 일반적인 경찰 조사 단계에서는 국선변호인을 받기 어렵고, 구속영장 심사나 체포·구속적부심 때는 변호인이 없으면 법원이 선정해요.</p></details>
+        <p class="qa-check">이 부분은 사건마다 다르니 확인이 필요해요.</p>
+        <div class="qa-cta"><a class="mini-call" href="tel:01035834544" data-act="call" data-loc="qa_q12">내 사건 확인하기</a><a class="mini-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="qa_q12">카톡으로 남기기</a></div>
+        <div class="qa-rel"><b>이어서 많이 묻는 질문</b><a href="#q3" data-act="qa_related" data-loc="q12_to_q3">진술 거부하면 불리할까</a><a href="#q2" data-act="qa_related" data-loc="q12_to_q2">출석요구에 안 가면</a></div>
+      </div>
+    </details>
+    <details class="qa" id="q6" data-st="respond victim">
+      <summary><span class="qn">Q</span><span class="qt">형사사건에서 피해자랑 합의하면, 처벌을 안 받나요?</span></summary>
+      <div class="qa-body">
+        <p class="qa-short">죄명에 따라 달라요. 모욕죄처럼 고소가 있어야 하는 죄(친고죄)는 고소가 취소되면, 단순 폭행·협박·명예훼손처럼 피해자가 처벌을 원하지 않으면 처벌할 수 없는 죄(반의사불벌죄)는 처벌불원 의사가 있으면 처벌할 수 없어요.</p>
+        <details class="qa-more"><summary>자세히 보기</summary><p>이때 고소 취소나 처벌불원은 1심 판결 선고 전까지 해야 해요. 상해, 사기, 성범죄, 공무집행방해 같은 대부분의 죄는 합의해도 수사와 재판이 이어지지만, 합의는 처벌을 줄이는 중요한 사정이 돼요. 합의서에는 금액뿐 아니라 처벌을 원하지 않는다는 뜻이 분명히 들어가야 해요.</p></details>
+        <p class="qa-check">이 부분은 사건마다 다르니 확인이 필요해요.</p>
+        <div class="qa-cta"><a class="mini-call" href="tel:01035834544" data-act="call" data-loc="qa_q6">내 사건 확인하기</a><a class="mini-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="qa_q6">카톡으로 남기기</a></div>
+        <div class="qa-rel"><b>이어서 많이 묻는 질문</b><a href="#q7" data-act="qa_related" data-loc="q6_to_q7">피해자가 합의를 거절하면</a><a href="#q8" data-act="qa_related" data-loc="q6_to_q8">반성문, 정말 도움 될까</a></div>
+      </div>
+    </details>
+    <details class="qa" id="q7" data-st="respond">
+      <summary><span class="qn">Q</span><span class="qt">피해자가 합의를 안 해 주면, 어떻게 해야 하나요?</span></summary>
+      <div class="qa-body">
+        <p class="qa-short">피해자에게 계속 연락하거나 집·직장으로 찾아가면 압박으로 받아들여져 오히려 불리해질 수 있으니 하지 마세요. 합의가 어렵다면 법원에 돈을 맡기는 형사공탁을 검토할 수 있고, 피해자의 인적사항을 몰라도 공탁할 수 있어요.</p>
+        <details class="qa-more"><summary>자세히 보기</summary><p>다만 공탁은 합의와 같지 않고, 법원은 공탁에 대한 피해자 의견도 듣기 때문에 효과가 제한될 수 있어요. 금액과 시기도 중요해요. 합의가 안 되더라도 반성, 재범 방지 노력, 탄원서처럼 다른 유리한 사정을 자료로 보여 줄 수 있어요.</p></details>
+        <p class="qa-check">이 부분은 사건마다 다르니 확인이 필요해요.</p>
+        <div class="qa-cta"><a class="mini-call" href="tel:01035834544" data-act="call" data-loc="qa_q7">내 사건 확인하기</a><a class="mini-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="qa_q7">카톡으로 남기기</a></div>
+        <div class="qa-rel"><b>이어서 많이 묻는 질문</b><a href="#q6" data-act="qa_related" data-loc="q7_to_q6">합의하면 처벌 안 받나</a><a href="#q8" data-act="qa_related" data-loc="q7_to_q8">반성문, 정말 도움 될까</a></div>
+      </div>
+    </details>
+    <details class="qa" id="q8" data-st="respond">
+      <summary><span class="qn">Q</span><span class="qt">형사사건에서 반성문을 쓰면, 정말 도움이 되나요?</span></summary>
+      <div class="qa-body">
+        <p class="qa-short">진지한 반성은 처벌을 정할 때 유리하게 참작되는 사정이에요. 하지만 반성문을 냈다는 것만으로 처벌이 줄지는 않고, 인터넷 양식을 베낀 반성문은 진정성을 인정받기 어려워요.</p>
+        <details class="qa-more"><summary>자세히 보기</summary><p>무엇을 잘못했는지 구체적으로 쓰고, 금주·상담·치료처럼 실제로 하고 있는 재발 방지 노력을 자료와 함께 보여 주는 게 좋아요. 혐의를 다투는 사건이라면 반성문에 인정하지 않은 사실을 적었다가 불리한 자료가 될 수 있으니 특히 조심해야 해요.</p></details>
+        <p class="qa-check">이 부분은 사건마다 다르니 확인이 필요해요.</p>
+        <div class="qa-cta"><a class="mini-call" href="tel:01035834544" data-act="call" data-loc="qa_q8">내 사건 확인하기</a><a class="mini-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="qa_q8">카톡으로 남기기</a></div>
+        <div class="qa-rel"><b>이어서 많이 묻는 질문</b><a href="#q7" data-act="qa_related" data-loc="q8_to_q7">피해자가 합의를 거절하면</a><a href="#q3" data-act="qa_related" data-loc="q8_to_q3">진술 거부하면 불리할까</a></div>
+      </div>
+    </details>
+    <details class="qa" id="q5" data-st="respond">
+      <summary><span class="qn">Q</span><span class="qt">고소를 당했는데, 저도 맞고소하면 유리한가요?</span></summary>
+      <div class="qa-body">
+        <p class="qa-short">맞고소가 언제나 유리한 건 아니에요. 상대방에게도 범죄가 있고 이를 증명할 증거가 있다면 고려해 볼 수 있지만, 증거 없이 감정으로 하면 수사기관에 좋지 않은 인상을 주거나 내 방어 논리와 부딪힐 수 있어요.</p>
+        <details class="qa-more"><summary>자세히 보기</summary><p>없는 사실을 보태 고소하면 오히려 내가 무고죄로 처벌받을 수 있어요. 먼저 내가 어떤 혐의로 고소당했는지 파악해 방어를 준비하고, 무고죄 고소는 내 사건 결과와 증거를 본 뒤 정하는 게 일반적이에요.</p></details>
+        <p class="qa-check">이 부분은 사건마다 다르니 확인이 필요해요.</p>
+        <div class="qa-cta"><a class="mini-call" href="tel:01035834544" data-act="call" data-loc="qa_q5">내 사건 확인하기</a><a class="mini-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="qa_q5">카톡으로 남기기</a></div>
+        <div class="qa-rel"><b>이어서 많이 묻는 질문</b><a href="#q14" data-act="qa_related" data-loc="q5_to_q14">무혐의 뒤 무고죄 고소</a><a href="#q6" data-act="qa_related" data-loc="q5_to_q6">합의하면 처벌 안 받나</a></div>
+      </div>
+    </details>
+    <details class="qa" id="q9" data-st="decide victim">
+      <summary><span class="qn">Q</span><span class="qt">경찰에서 불송치 결정이 나면, 사건이 완전히 끝난 건가요?</span></summary>
+      <div class="qa-body">
+        <p class="qa-short">불송치 결정은 경찰 단계의 판단이라 무죄 판결처럼 확정된 게 아니에요. 고소인이 이의신청을 하면 사건은 검사에게 넘어가고, 이의신청이 없어도 검사가 기록을 검토해 재수사를 요청할 수 있어요.</p>
+        <details class="qa-more"><summary>자세히 보기</summary><p>새로운 증거가 나오면 다시 수사가 시작될 수도 있어요. 불송치 이유가 증거 부족인지, 죄가 되지 않는다는 것인지 확인하고, 그동안 낸 자료는 지우지 말고 보관해 두세요.</p></details>
+        <p class="qa-check">이 부분은 사건마다 다르니 확인이 필요해요.</p>
+        <div class="qa-cta"><a class="mini-call" href="tel:01035834544" data-act="call" data-loc="qa_q9">내 사건 확인하기</a><a class="mini-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="qa_q9">카톡으로 남기기</a></div>
+        <div class="qa-rel"><b>이어서 많이 묻는 질문</b><a href="#q14" data-act="qa_related" data-loc="q9_to_q14">무혐의 뒤 무고죄 고소</a><a href="#q5" data-act="qa_related" data-loc="q9_to_q5">맞고소하면 유리할까</a></div>
+      </div>
+    </details>
+    <details class="qa" id="q10" data-st="decide">
+      <summary><span class="qn">Q</span><span class="qt">형사사건으로 수사받는 중인데, 회사에 알려지나요?</span></summary>
+      <div class="qa-body">
+        <p class="qa-short">일반 회사에 다닌다면 수사를 받는다는 사실이 회사에 자동으로 통보되지는 않아요. 회사가 직원의 범죄경력을 마음대로 조회할 수도 없어요.</p>
+        <details class="qa-more"><summary>자세히 보기</summary><p>다만 공무원과 사립학교 교원, 일부 공공기관 직원은 수사를 시작하고 마칠 때 소속 기관에 통보돼요. 회사와 관련된 사건이거나, 회사에 압수수색이 오거나, 체포·구속돼 출근하지 못하면 알려질 수 있어요. 우편물이 직장으로 가지 않도록 개인 연락처와 받을 주소를 수사관에게 미리 알려 두고, 회사 규정에 형사사건을 알려야 하는 조항이 있는지도 확인하세요.</p></details>
+        <p class="qa-check">이 부분은 사건마다 다르니 확인이 필요해요.</p>
+        <div class="qa-cta"><a class="mini-call" href="tel:01035834544" data-act="call" data-loc="qa_q10">내 사건 확인하기</a><a class="mini-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="qa_q10">카톡으로 남기기</a></div>
+        <div class="qa-rel"><b>이어서 많이 묻는 질문</b><a href="#q11" data-act="qa_related" data-loc="q10_to_q11">벌금 낼 돈이 없다면</a><a href="#q9" data-act="qa_related" data-loc="q10_to_q9">불송치 나면 끝일까</a></div>
+      </div>
+    </details>
+    <details class="qa" id="q11" data-st="after">
+      <summary><span class="qn">Q</span><span class="qt">형사사건 벌금이 나왔는데 낼 돈이 없으면, 어떻게 되나요?</span></summary>
+      <div class="qa-body">
+        <p class="qa-short">돈이 없다고 벌금이 면제되지는 않고, 끝까지 내지 않으면 재산 압류나 노역장 유치로 이어질 수 있어요. 경제적 사정이 어렵다면 검사에게 분할납부나 납부연기를 신청할 수 있어요.</p>
+        <details class="qa-more"><summary>자세히 보기</summary><p>벌금이 500만 원 이하라면 법원의 허가를 받아 사회봉사로 대신하는 제도도 있는데, 검사의 납부명령일부터 30일 안에 신청해야 해요. 어느 쪽이든 형편이 어렵다는 걸 보여 줄 서류가 필요해요. 아직 벌금이 확정되기 전이라면 약식명령은 7일 안에 정식재판을 청구할 수 있다는 점도 확인하세요.</p></details>
+        <p class="qa-check">이 부분은 사건마다 다르니 확인이 필요해요.</p>
+        <div class="qa-cta"><a class="mini-call" href="tel:01035834544" data-act="call" data-loc="qa_q11">내 사건 확인하기</a><a class="mini-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="qa_q11">카톡으로 남기기</a></div>
+        <div class="qa-rel"><b>이어서 많이 묻는 질문</b><a href="#q10" data-act="qa_related" data-loc="q11_to_q10">수사받으면 회사에 알려질까</a><a href="#q6" data-act="qa_related" data-loc="q11_to_q6">합의하면 처벌 안 받나</a></div>
+      </div>
+    </details>
+    <details class="qa" id="q14" data-st="after">
+      <summary><span class="qn">Q</span><span class="qt">고소당했다가 무혐의를 받았는데, 고소한 사람을 무고죄로 고소할 수 있나요?</span></summary>
+      <div class="qa-body">
+        <p class="qa-short">고소는 할 수 있지만, 무혐의를 받았다는 것만으로 무고죄가 되지는 않아요. 무고죄(10년 이하 징역 또는 1,500만 원 이하 벌금)가 되려면 상대방이 처벌받게 할 목적으로, 거짓인 줄 알면서 신고했다는 점이 증명돼야 해요.</p>
+        <details class="qa-more"><summary>자세히 보기</summary><p>증거가 부족해서 무혐의가 났거나, 상대방이 착각하거나 조금 과장한 정도라면 무고죄를 인정받기 어려워요. 먼저 불송치 결정서나 불기소 이유를 확인하고, 상대방의 신고가 거짓이라는 걸 보여 줄 자료가 있는지 살펴보세요.</p></details>
+        <p class="qa-check">이 부분은 사건마다 다르니 확인이 필요해요.</p>
+        <div class="qa-cta"><a class="mini-call" href="tel:01035834544" data-act="call" data-loc="qa_q14">내 사건 확인하기</a><a class="mini-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="qa_q14">카톡으로 남기기</a></div>
+        <div class="qa-rel"><b>이어서 많이 묻는 질문</b><a href="#q9" data-act="qa_related" data-loc="q14_to_q9">불송치 나면 끝일까</a><a href="#q5" data-act="qa_related" data-loc="q14_to_q5">맞고소하면 유리할까</a></div>
+      </div>
+    </details>
+    <details class="qa" id="q13" data-st="victim">
+      <summary><span class="qn">Q</span><span class="qt">고소하고 싶은데, 경찰서에 혼자 가서 고소장을 내도 되나요?</span></summary>
+      <div class="qa-body">
+        <p class="qa-short">네, 변호사 없이 혼자 경찰서에 가서 고소장을 내도 돼요. 말로 고소하는 것도 가능해요(형사소송법 제237조).</p>
+        <details class="qa-more"><summary>자세히 보기</summary><p>신분증, 고소장, 그리고 대화 내역·이체 내역·사진 같은 증거를 날짜순으로 정리해 가세요. 범죄가 일어난 곳이나 상대방 주소지 경찰서에 내면 이송 시간이 줄어요. 고소장에는 억울한 감정보다 상대방의 어떤 행동이 언제 어떻게 있었는지를 사실대로 적어야 하고, 부풀려 쓰면 무고 문제가 생길 수 있어요. 접수한 뒤에는 고소인 조사가 이어져요.</p></details>
+        <p class="qa-check">이 부분은 사건마다 다르니 확인이 필요해요.</p>
+        <div class="qa-cta"><a class="mini-call" href="tel:01035834544" data-act="call" data-loc="qa_q13">내 사건 확인하기</a><a class="mini-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="qa_q13">카톡으로 남기기</a></div>
+        <div class="qa-rel"><b>이어서 많이 묻는 질문</b><a href="#q9" data-act="qa_related" data-loc="q13_to_q9">불송치 나면 끝일까</a><a href="#q6" data-act="qa_related" data-loc="q13_to_q6">합의하면 처벌 안 받나</a></div>
+      </div>
+    </details>
     </div>
-    <div class="tile"><small>유튜브에 올린 설명 영상</small><strong>1,557<u>편</u></strong><span>모든 채널 합계<br>(2026년 12월 기준)</span></div>
-    <div class="tile"><small>대한변협 등록 전문분야</small><strong>2<u>개</u></strong><span>형사법(2019)<br>의료(2021)</span></div>
-  </div>
-</div></section>
-
-<section id="promise"><div class="wrap">
-  <div class="kick">오른이 일하는 방식</div>
-  <h2>세 가지는<br>꼭 지켜요</h2>
-  <div class="promises">
-    <div class="prom"><span class="no">01</span><b>상담한 변호사가 끝까지 해요</b><p>처음 이야기를 들은 변호사가 조사 준비부터 합의, 재판까지 같이 가요. 상담 따로, 수행 따로 하지 않아요.</p></div>
-    <div class="prom"><span class="no">02</span><b>인정할 것과 다툴 것부터 나눠요</b><p>다퉈야 하는 사건인지, 합의와 선처 준비에 힘을 써야 하는 사건인지에 따라 대응이 완전히 달라져요.</p></div>
-    <div class="prom"><span class="no">03</span><b>겁주지도, 장담하지도 않아요</b><p>위험을 부풀리거나 결과를 약속하지 않아요. 모든 사건에 선임을 권하지도 않아요.</p></div>
+    <p class="qna-out">공무집행방해 사건이라면, <a href="https://xn--ob0bw00awoaq9jgqa019aqmb0x8c.com/" target="_blank" rel="noopener" data-act="qa_gongjip" data-loc="qna">공무집행방해 질문은 여기서 ↗</a></p>
   </div>
 </div></section>
 
@@ -207,6 +333,31 @@
   </div>
 </div></section>
 
+<section class="soft" id="proof"><div class="wrap">
+  <div class="kick">직접 확인해 보세요</div>
+  <h2>말보다<br>확인할 수 있는 것</h2>
+  <div class="proof">
+    <div class="tile wide">
+      <small>대한변호사협회 등록 전문분야</small>
+      <strong>형사법</strong>
+      <span>2019년 12월 등록. 대한변협 변호사 검색에서 누구나 확인할 수 있어요.</span>
+      <a class="chk" href="https://www.koreanbar.or.kr/pages/search/search1.asp?parts=&amp;searchtype=mname&amp;searchstr=%EB%B0%95%EC%84%9D%EC%A3%BC&amp;special1=&amp;special1_1=&amp;sido1=&amp;gun1=" target="_blank" rel="noopener" data-act="verify" data-loc="proof">대한변협에서 등록 확인하기 <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="tile"><small>유튜브에 올린 설명 영상</small><strong>1,557<u>편</u></strong><span>모든 채널 합계<br>(2026년 12월 기준)</span></div>
+    <div class="tile"><small>대한변협 등록 전문분야</small><strong>2<u>개</u></strong><span>형사법(2019)<br>의료(2021)</span></div>
+  </div>
+</div></section>
+
+<section id="promise"><div class="wrap">
+  <div class="kick">오른이 일하는 방식</div>
+  <h2>세 가지는<br>꼭 지켜요</h2>
+  <div class="promises">
+    <div class="prom"><span class="no">01</span><b>상담한 변호사가 끝까지 해요</b><p>처음 이야기를 들은 변호사가 조사 준비부터 합의, 재판까지 같이 가요. 상담 따로, 수행 따로 하지 않아요.</p></div>
+    <div class="prom"><span class="no">02</span><b>인정할 것과 다툴 것부터 나눠요</b><p>다퉈야 하는 사건인지, 합의와 선처 준비에 힘을 써야 하는 사건인지에 따라 대응이 완전히 달라져요.</p></div>
+    <div class="prom"><span class="no">03</span><b>겁주지도, 장담하지도 않아요</b><p>위험을 부풀리거나 결과를 약속하지 않아요. 모든 사건에 선임을 권하지도 않아요.</p></div>
+  </div>
+</div></section>
+
 <section id="contact"><div class="wrap">
   <div class="final">
     <h2>혼자 고민하지 말고<br><em>지금</em> 물어보세요</h2>
@@ -237,6 +388,6 @@
   <a class="btn btn-main" href="tel:01035834544" data-act="call" data-loc="bar">전화 상담</a>
   <a class="btn btn-kakao" href="https://pf.kakao.com/_vYxceX/chat" target="_blank" rel="noopener" data-act="kakao" data-loc="bar">카톡 상담</a>
 </nav>
-<script src="main.js?v=20261211e"></script>
+<script src="main.js?v=20261214q"></script>
 </body>
 </html>

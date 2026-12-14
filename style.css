@@ -307,3 +307,52 @@ body.sub{padding-bottom:0}
 .rail{scroll-padding:0 20px}@media (min-width:900px){.rail{scroll-padding:0}}
 .soft .area{background:#fff}#results .doc{background:var(--warm)}#results .paper{background:#E6E3DB}#results .paper::after{background:linear-gradient(180deg,rgba(230,227,219,0),#E6E3DB)}
 .vid .body b:first-child{margin-top:0}
+
+/* ===== 단계별 질문 (2026-12-14) ===== */
+.qna{margin-top:56px;scroll-margin-top:80px}
+.qna .lead{margin-top:10px;color:var(--sub)}
+.steps{display:flex;gap:8px;margin:22px -20px 0;padding:0 20px 4px;overflow-x:auto;scrollbar-width:none;scroll-padding:0 20px}
+.steps::-webkit-scrollbar{display:none}
+.st{flex:none;border:0;background:var(--warm);border-radius:16px;padding:11px 15px;text-align:left;cursor:pointer;font-family:inherit;color:var(--ink)}
+.st b{display:block;font-size:16px}
+.st span{display:block;font-size:12.5px;color:var(--sub);white-space:nowrap}
+.st.on{background:var(--teal);color:#fff}
+.st.on span{color:var(--mint-t)}
+.qa-list{margin-top:16px;display:grid;gap:10px}
+.qa{display:none;border-radius:18px;background:var(--warm);scroll-margin-top:90px}
+.qa.show{display:block}
+.qa>summary{list-style:none;cursor:pointer;display:flex;gap:12px;align-items:flex-start;padding:18px 52px 18px 18px;position:relative;font-size:17px;font-weight:700;line-height:1.45}
+.qa>summary::-webkit-details-marker{display:none}
+.qa>summary::after{content:"+";position:absolute;right:18px;top:16px;width:26px;height:26px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:18px;font-weight:600;color:var(--teal)}
+.qa[open]>summary::after{content:"−";background:var(--teal);color:#fff}
+.qa.flash{animation:qflash 1.6s}
+@keyframes qflash{0%,40%{box-shadow:0 0 0 4px rgba(43,168,154,.35)}100%{box-shadow:none}}
+.qn{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font-size:14px;display:grid;place-items:center;margin-top:1px}
+.qa-body{padding:0 18px 18px 56px;font-size:16px;color:var(--sub)}
+.qa-short{color:var(--ink);font-weight:600}
+.qa-more{margin-top:8px}
+.qa-more>summary{cursor:pointer;list-style:none;color:var(--teal);font-size:14.5px;font-weight:700}
+.qa-more>summary::-webkit-details-marker{display:none}
+.qa-more>summary::before{content:"+ "}
+.qa-more[open]>summary::before{content:"− "}
+.qa-more p{margin-top:6px;font-size:15.5px}
+.qa-vid{position:relative;display:block;width:150px;aspect-ratio:9/16;border:0;padding:0;border-radius:12px;overflow:hidden;background:#111;margin-top:14px;cursor:pointer}
+.qa-vid img,.qa-vid iframe{display:block;width:100%;height:100%;object-fit:cover;border:0}
+.qa-vid .play{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:rgba(0,0,0,.55)}
+.qa-check{margin-top:12px;font-size:15px;font-weight:700;color:var(--teal)}
+.qa-cta{display:flex;gap:8px;margin-top:8px}
+.qa-cta a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:12px;font-size:15px;font-weight:800;text-decoration:none;white-space:nowrap}
+.mini-call{background:var(--teal);color:#fff}
+.mini-kakao{background:#fff;color:var(--teal);box-shadow:inset 0 0 0 1.5px var(--teal)}
+.qa-rel{margin-top:14px;padding-top:12px;border-top:1px dashed #d9dcd7;display:flex;flex-direction:column;gap:6px}
+.qa-rel b{font-size:13.5px;color:var(--faint)}
+.qa-rel a{position:relative;display:block;padding:10px 32px 10px 14px;background:#fff;border-radius:12px;font-size:15px;font-weight:700;color:var(--teal);text-decoration:none}
+.qa-rel a::after{content:"";position:absolute;right:15px;top:50%;width:7px;height:7px;border-top:2px solid var(--teal);border-right:2px solid var(--teal);transform:translateY(-50%) rotate(45deg)}
+.qna-out{margin-top:16px;font-size:15px;color:var(--sub)}
+.qna-out a{color:var(--teal);font-weight:700}
+@media (max-width:420px){.qa-body{padding-left:18px}}
+@media (min-width:900px){
+  .steps{display:grid;grid-template-columns:repeat(6,1fr);margin:24px 0 0;padding:0;overflow:visible}
+  .st span{white-space:normal}
+  .qa-list{grid-template-columns:1fr 1fr;align-items:start}
+}

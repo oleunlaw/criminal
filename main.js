@@ -171,3 +171,32 @@ document.querySelectorAll('.doc[data-full]').forEach(function (d) {
     track('doc', srcs[0]);
   });
 });
+
+/* ===== 단계별 질문 (2026-12-14) ===== */
+(function () {
+  var tabs = document.querySelectorAll('.qna .st'), items = document.querySelectorAll('.qa');
+  if (!tabs.length) return;
+  function show(st) {
+    tabs.forEach(function (b) { b.classList.toggle('on', b.dataset.st === st); });
+    items.forEach(function (d) { d.classList.toggle('show', d.dataset.st.split(' ').indexOf(st) >= 0); });
+  }
+  show(tabs[0].dataset.st);
+  function openQ(id) {
+    var d = document.getElementById(id); if (!d || !d.classList.contains('qa')) return;
+    if (!d.classList.contains('show')) show(d.dataset.st.split(' ')[0]);
+    d.open = true; d.classList.remove('flash'); void d.offsetWidth; d.classList.add('flash');
+    setTimeout(function () { d.scrollIntoView({behavior: 'smooth', block: 'start'}); }, 30);
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('.qna .st'); if (t) { show(t.dataset.st); return; }
+    var a = e.target.closest('.qa-rel a');
+    if (a) { e.preventDefault(); history.replaceState(null, '', a.getAttribute('href')); openQ(a.getAttribute('href').slice(1)); return; }
+    var v = e.target.closest('.qa-vid[data-yt]');
+    if (v && !v.querySelector('iframe')) v.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + v.dataset.yt + '?autoplay=1&rel=0&playsinline=1" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>';
+  });
+  items.forEach(function (d) {
+    d.addEventListener('toggle', function () { if (d.open && window.gtag) gtag('event', 'qa_open', {question: d.id}); });
+  });
+  if (/^#q\d+$/.test(location.hash)) openQ(location.hash.slice(1));
+  window.addEventListener('hashchange', function () { if (/^#q\d+$/.test(location.hash)) openQ(location.hash.slice(1)); });
+})();
