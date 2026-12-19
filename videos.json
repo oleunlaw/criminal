@@ -2,6 +2,13 @@
  "channel": "@lawoleun",
  "videos": [
   {
+   "id": "uJERW0e-cbQ",
+   "title": "친구한테 빌린 4천만 원 못 갚았는데 사기 고소?",
+   "cat": "",
+   "short": true,
+   "published": "2026-12-19"
+  },
+  {
    "id": "5vcS_meoAZY",
    "title": "몸싸움 중 한 번 밀쳤는데 상대가 크게 다쳤다면? 처벌은 | 상해",
    "cat": "",
@@ -98,13 +105,6 @@
    "cat": "사기고소",
    "short": true,
    "published": "2026-12-05"
-  },
-  {
-   "id": "SxE3UsuSWTo",
-   "title": "“송치됐습니다” 카톡을 받았다면",
-   "cat": "송치",
-   "short": true,
-   "published": "2026-12-04"
   }
  ]
 }
