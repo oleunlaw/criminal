@@ -2,6 +2,13 @@
  "channel": "@lawoleun",
  "videos": [
   {
+   "id": "eE3rl4OpCeE",
+   "title": "남의 우산 내 건 줄 알고 가져가면 절도? 무죄·유죄 갈린 이유",
+   "cat": "",
+   "short": true,
+   "published": "2026-12-27"
+  },
+  {
    "id": "O37jmiz4kcs",
    "title": "벌금형 전과, 몇 년 지나면 없어질까?",
    "cat": "",
@@ -98,13 +105,6 @@
    "cat": "",
    "short": true,
    "published": "2026-12-17"
-  },
-  {
-   "id": "XCzP2HJDmYk",
-   "title": "피해자가 합의 안 해 주면? 합의 없이 벌금 얼마 나왔을까 | 상해",
-   "cat": "합의금",
-   "short": true,
-   "published": "2026-12-16"
   }
  ]
 }
